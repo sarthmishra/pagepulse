@@ -47,7 +47,7 @@ function App() {
     } catch (err) {
       // This catches both thrown errors above AND network-level failures
       // (e.g. backend is down, CORS blocked, no internet).
-      setError(err.message === 'Failed to fetch'
+      setError(err instanceof TypeError
         ? 'Could not reach the Page Pulse server. Is the backend running?'
         : err.message)
     } finally {
