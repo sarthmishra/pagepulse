@@ -5,7 +5,7 @@ meta description, H1 count, images missing alt text, and word count.
 
 Built for the Digital Heroes SDE internship qualification task.
 
-**Live demo:** _(add link once deployed)_
+**Live demo:** https://pagepulse-jdtd.onrender.com (backend) · https://pagepulse-dj6sv4o44-sarth-s-team.vercel.app (frontend)
 **Loom walkthrough:** _(add link once recorded)_
 
 ## Structure
